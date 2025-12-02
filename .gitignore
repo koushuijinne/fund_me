@@ -1,0 +1,22 @@
+# npm packages
+node_modules
+
+# environment files
+.env
+.env.enc
+
+# Hardhat files
+cache
+artifacts
+deployments
+
+# TypeChain files
+typechain
+typechain-types
+
+# solidity-coverage files
+coverage
+coverage.json
+
+# vscode settings
+.vscode
